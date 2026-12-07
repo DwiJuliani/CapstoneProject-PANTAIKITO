@@ -1,0 +1,1585 @@
+{
+  "n_total": 1147,
+  "threshold_m_per_yr": 10.0,
+  "n_extreme_accretion": 70,
+  "n_extreme_erosion": 34,
+  "n_normal": 1043,
+  "accretion_by_kecamatan": {
+    "Gading Cempaka": 70
+  },
+  "accretion_monotonic": 50,
+  "accretion_transects": [
+    {
+      "id": 1392,
+      "kec": "Gading Cempaka",
+      "lat": -3.89591,
+      "lon": 102.29537,
+      "lrr": 51.683,
+      "sce": 159.13,
+      "r2": 0.982,
+      "se": 7.073,
+      "shape": {
+        "n": 3,
+        "range_m": 159.1,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 87.0,
+        "values": [
+          -400.3,
+          -313.3,
+          -241.2
+        ]
+      }
+    },
+    {
+      "id": 1391,
+      "kec": "Gading Cempaka",
+      "lat": -3.89576,
+      "lon": 102.29556,
+      "lrr": 46.605,
+      "sce": 143.83,
+      "r2": 0.978,
+      "se": 6.951,
+      "shape": {
+        "n": 3,
+        "range_m": 143.8,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 77.2,
+        "values": [
+          -385.8,
+          -308.6,
+          -242.0
+        ]
+      }
+    },
+    {
+      "id": 1384,
+      "kec": "Gading Cempaka",
+      "lat": -3.89452,
+      "lon": 102.29667,
+      "lrr": 43.672,
+      "sce": 132.5,
+      "r2": 0.997,
+      "se": 2.562,
+      "shape": {
+        "n": 3,
+        "range_m": 132.5,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 81.5,
+        "values": [
+          -395.7,
+          -314.2,
+          -263.2
+        ]
+      }
+    },
+    {
+      "id": 1390,
+      "kec": "Gading Cempaka",
+      "lat": -3.89558,
+      "lon": 102.29572,
+      "lrr": 43.427,
+      "sce": 138.28,
+      "r2": 0.908,
+      "se": 13.862,
+      "shape": {
+        "n": 3,
+        "range_m": 138.3,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 83.5,
+        "values": [
+          -386.8,
+          -332.0,
+          -248.5
+        ]
+      }
+    },
+    {
+      "id": 1387,
+      "kec": "Gading Cempaka",
+      "lat": -3.89505,
+      "lon": 102.29619,
+      "lrr": 42.392,
+      "sce": 131.11,
+      "r2": 0.975,
+      "se": 6.813,
+      "shape": {
+        "n": 3,
+        "range_m": 131.1,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 69.0,
+        "values": [
+          -392.3,
+          -323.3,
+          -261.2
+        ]
+      }
+    },
+    {
+      "id": 1393,
+      "kec": "Gading Cempaka",
+      "lat": -3.89611,
+      "lon": 102.29524,
+      "lrr": 41.908,
+      "sce": 135.04,
+      "r2": 0.871,
+      "se": 16.125,
+      "shape": {
+        "n": 3,
+        "range_m": 135.0,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 88.4,
+        "values": [
+          -386.6,
+          -340.0,
+          -251.6
+        ]
+      }
+    },
+    {
+      "id": 1389,
+      "kec": "Gading Cempaka",
+      "lat": -3.89538,
+      "lon": 102.29586,
+      "lrr": 41.626,
+      "sce": 125.95,
+      "r2": 0.998,
+      "se": 1.855,
+      "shape": {
+        "n": 3,
+        "range_m": 125.9,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 78.9,
+        "values": [
+          -396.4,
+          -317.5,
+          -270.5
+        ]
+      }
+    },
+    {
+      "id": 1386,
+      "kec": "Gading Cempaka",
+      "lat": -3.89488,
+      "lon": 102.29636,
+      "lrr": 40.089,
+      "sce": 124.71,
+      "r2": 0.964,
+      "se": 7.694,
+      "shape": {
+        "n": 3,
+        "range_m": 124.7,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 62.4,
+        "values": [
+          -386.4,
+          -324.0,
+          -261.7
+        ]
+      }
+    },
+    {
+      "id": 1388,
+      "kec": "Gading Cempaka",
+      "lat": -3.89524,
+      "lon": 102.29606,
+      "lrr": 37.698,
+      "sce": 120.3,
+      "r2": 0.901,
+      "se": 12.474,
+      "shape": {
+        "n": 3,
+        "range_m": 120.3,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 73.7,
+        "values": [
+          -377.2,
+          -330.6,
+          -256.9
+        ]
+      }
+    },
+    {
+      "id": 1383,
+      "kec": "Gading Cempaka",
+      "lat": -3.89438,
+      "lon": 102.29687,
+      "lrr": 36.428,
+      "sce": 117.33,
+      "r2": 0.872,
+      "se": 13.938,
+      "shape": {
+        "n": 3,
+        "range_m": 117.3,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 76.7,
+        "values": [
+          -376.0,
+          -335.4,
+          -258.7
+        ]
+      }
+    },
+    {
+      "id": 1381,
+      "kec": "Gading Cempaka",
+      "lat": -3.89402,
+      "lon": 102.29717,
+      "lrr": 36.152,
+      "sce": 116.82,
+      "r2": 0.862,
+      "se": 14.495,
+      "shape": {
+        "n": 3,
+        "range_m": 116.8,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 78.0,
+        "values": [
+          -385.1,
+          -346.3,
+          -268.3
+        ]
+      }
+    },
+    {
+      "id": 1379,
+      "kec": "Gading Cempaka",
+      "lat": -3.89368,
+      "lon": 102.29749,
+      "lrr": 34.511,
+      "sce": 110.42,
+      "r2": 0.893,
+      "se": 11.934,
+      "shape": {
+        "n": 3,
+        "range_m": 110.4,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 69.0,
+        "values": [
+          -385.2,
+          -343.8,
+          -274.8
+        ]
+      }
+    },
+    {
+      "id": 1378,
+      "kec": "Gading Cempaka",
+      "lat": -3.89352,
+      "lon": 102.29767,
+      "lrr": 31.631,
+      "sce": 101.54,
+      "r2": 0.883,
+      "se": 11.507,
+      "shape": {
+        "n": 3,
+        "range_m": 101.5,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 64.8,
+        "values": [
+          -375.5,
+          -338.8,
+          -274.0
+        ]
+      }
+    },
+    {
+      "id": 1382,
+      "kec": "Gading Cempaka",
+      "lat": -3.8942,
+      "lon": 102.29702,
+      "lrr": 31.355,
+      "sce": 98.55,
+      "r2": 0.942,
+      "se": 7.765,
+      "shape": {
+        "n": 3,
+        "range_m": 98.6,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 53.8,
+        "values": [
+          -380.6,
+          -335.8,
+          -282.0
+        ]
+      }
+    },
+    {
+      "id": 1385,
+      "kec": "Gading Cempaka",
+      "lat": -3.89473,
+      "lon": 102.29654,
+      "lrr": 28.825,
+      "sce": 90.31,
+      "r2": 0.949,
+      "se": 6.651,
+      "shape": {
+        "n": 3,
+        "range_m": 90.3,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 48.0,
+        "values": [
+          -375.7,
+          -333.4,
+          -285.4
+        ]
+      }
+    },
+    {
+      "id": 1377,
+      "kec": "Gading Cempaka",
+      "lat": -3.89338,
+      "lon": 102.29782,
+      "lrr": 28.704,
+      "sce": 89.5,
+      "r2": 0.96,
+      "se": 5.86,
+      "shape": {
+        "n": 3,
+        "range_m": 89.5,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 45.6,
+        "values": [
+          -371.2,
+          -327.3,
+          -281.7
+        ]
+      }
+    },
+    {
+      "id": 1376,
+      "kec": "Gading Cempaka",
+      "lat": -3.89322,
+      "lon": 102.29792,
+      "lrr": 28.509,
+      "sce": 90.67,
+      "r2": 0.911,
+      "se": 8.914,
+      "shape": {
+        "n": 3,
+        "range_m": 90.6,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 54.2,
+        "values": [
+          -382.0,
+          -345.6,
+          -291.4
+        ]
+      }
+    },
+    {
+      "id": 1380,
+      "kec": "Gading Cempaka",
+      "lat": -3.89387,
+      "lon": 102.29736,
+      "lrr": 28.228,
+      "sce": 87.59,
+      "r2": 0.969,
+      "se": 5.032,
+      "shape": {
+        "n": 3,
+        "range_m": 87.6,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 44.8,
+        "values": [
+          -372.3,
+          -327.5,
+          -284.7
+        ]
+      }
+    },
+    {
+      "id": 1364,
+      "kec": "Gading Cempaka",
+      "lat": -3.89099,
+      "lon": 102.29967,
+      "lrr": 26.538,
+      "sce": 128.15,
+      "r2": 0.844,
+      "se": 8.055,
+      "shape": {
+        "n": 4,
+        "range_m": 128.2,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 77.2,
+        "values": [
+          -377.6,
+          -375.8,
+          -326.6,
+          -249.4
+        ]
+      }
+    },
+    {
+      "id": 1365,
+      "kec": "Gading Cempaka",
+      "lat": -3.89117,
+      "lon": 102.29951,
+      "lrr": 25.317,
+      "sce": 118.27,
+      "r2": 0.849,
+      "se": 7.551,
+      "shape": {
+        "n": 4,
+        "range_m": 118.2,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 66.9,
+        "values": [
+          -382.1,
+          -380.6,
+          -313.7,
+          -263.9
+        ]
+      }
+    },
+    {
+      "id": 1368,
+      "kec": "Gading Cempaka",
+      "lat": -3.89175,
+      "lon": 102.29912,
+      "lrr": 25.035,
+      "sce": 121.88,
+      "r2": 0.855,
+      "se": 7.301,
+      "shape": {
+        "n": 4,
+        "range_m": 121.8,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 75.4,
+        "values": [
+          -362.6,
+          -357.7,
+          -316.2,
+          -240.8
+        ]
+      }
+    },
+    {
+      "id": 1359,
+      "kec": "Gading Cempaka",
+      "lat": -3.89013,
+      "lon": 102.30012,
+      "lrr": 24.807,
+      "sce": 121.73,
+      "r2": 0.941,
+      "se": 4.402,
+      "shape": {
+        "n": 4,
+        "range_m": 121.7,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 63.6,
+        "values": [
+          -396.0,
+          -374.2,
+          -337.9,
+          -274.3
+        ]
+      }
+    },
+    {
+      "id": 1565,
+      "kec": "Gading Cempaka",
+      "lat": -3.90241,
+      "lon": 102.29003,
+      "lrr": 24.15,
+      "sce": 118.65,
+      "r2": 0.817,
+      "se": 11.431,
+      "shape": {
+        "n": 3,
+        "range_m": 118.7,
+        "monotonic": false,
+        "sign_changes": 1,
+        "max_step_m": 118.7,
+        "values": [
+          -385.1,
+          -389.6,
+          -270.9
+        ]
+      }
+    },
+    {
+      "id": 1366,
+      "kec": "Gading Cempaka",
+      "lat": -3.89138,
+      "lon": 102.2994,
+      "lrr": 24.086,
+      "sce": 117.34,
+      "r2": 0.836,
+      "se": 7.553,
+      "shape": {
+        "n": 4,
+        "range_m": 117.3,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 75.7,
+        "values": [
+          -364.2,
+          -362.2,
+          -322.6,
+          -246.9
+        ]
+      }
+    },
+    {
+      "id": 1363,
+      "kec": "Gading Cempaka",
+      "lat": -3.89079,
+      "lon": 102.2998,
+      "lrr": 23.858,
+      "sce": 116.32,
+      "r2": 0.828,
+      "se": 7.682,
+      "shape": {
+        "n": 4,
+        "range_m": 116.3,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 76.5,
+        "values": [
+          -382.6,
+          -381.5,
+          -342.8,
+          -266.3
+        ]
+      }
+    },
+    {
+      "id": 1373,
+      "kec": "Gading Cempaka",
+      "lat": -3.89268,
+      "lon": 102.29838,
+      "lrr": 23.818,
+      "sce": 75.81,
+      "r2": 0.909,
+      "se": 7.546,
+      "shape": {
+        "n": 3,
+        "range_m": 75.8,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 45.6,
+        "values": [
+          -368.4,
+          -338.2,
+          -292.6
+        ]
+      }
+    },
+    {
+      "id": 1362,
+      "kec": "Gading Cempaka",
+      "lat": -3.89069,
+      "lon": 102.29984,
+      "lrr": 23.483,
+      "sce": 108.92,
+      "r2": 0.84,
+      "se": 7.26,
+      "shape": {
+        "n": 4,
+        "range_m": 108.9,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 65.9,
+        "values": [
+          -400.8,
+          -400.1,
+          -334.2,
+          -291.9
+        ]
+      }
+    },
+    {
+      "id": 1369,
+      "kec": "Gading Cempaka",
+      "lat": -3.89192,
+      "lon": 102.29895,
+      "lrr": 23.426,
+      "sce": 74.85,
+      "r2": 0.897,
+      "se": 7.926,
+      "shape": {
+        "n": 3,
+        "range_m": 74.9,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 46.3,
+        "values": [
+          -376.2,
+          -347.6,
+          -301.3
+        ]
+      }
+    },
+    {
+      "id": 1564,
+      "kec": "Gading Cempaka",
+      "lat": -3.90071,
+      "lon": 102.29076,
+      "lrr": 22.203,
+      "sce": 62.42,
+      "r2": 0.903,
+      "se": 7.263,
+      "shape": {
+        "n": 3,
+        "range_m": 62.4,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 61.1,
+        "values": [
+          -467.7,
+          -406.6,
+          -405.3
+        ]
+      }
+    },
+    {
+      "id": 1809,
+      "kec": "Gading Cempaka",
+      "lat": -3.91382,
+      "lon": 102.30212,
+      "lrr": 22.071,
+      "sce": 115.45,
+      "r2": 0.641,
+      "se": 11.689,
+      "shape": {
+        "n": 4,
+        "range_m": 115.5,
+        "monotonic": false,
+        "sign_changes": 1,
+        "max_step_m": 114.4,
+        "values": [
+          -486.6,
+          -372.2,
+          -371.1,
+          -372.0
+        ]
+      }
+    },
+    {
+      "id": 1423,
+      "kec": "Gading Cempaka",
+      "lat": -3.90023,
+      "lon": 102.29036,
+      "lrr": 21.889,
+      "sce": 61.54,
+      "r2": 0.903,
+      "se": 7.154,
+      "shape": {
+        "n": 3,
+        "range_m": 61.6,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 60.3,
+        "values": [
+          -391.9,
+          -331.6,
+          -330.3
+        ]
+      }
+    },
+    {
+      "id": 1424,
+      "kec": "Gading Cempaka",
+      "lat": -3.90024,
+      "lon": 102.29026,
+      "lrr": 21.616,
+      "sce": 60.99,
+      "r2": 0.913,
+      "se": 6.687,
+      "shape": {
+        "n": 3,
+        "range_m": 61.0,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 58.7,
+        "values": [
+          -391.8,
+          -333.1,
+          -330.8
+        ]
+      }
+    },
+    {
+      "id": 1563,
+      "kec": "Gading Cempaka",
+      "lat": -3.90071,
+      "lon": 102.29026,
+      "lrr": 21.616,
+      "sce": 60.99,
+      "r2": 0.913,
+      "se": 6.687,
+      "shape": {
+        "n": 3,
+        "range_m": 61.0,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 58.7,
+        "values": [
+          -466.8,
+          -408.1,
+          -405.8
+        ]
+      }
+    },
+    {
+      "id": 1375,
+      "kec": "Gading Cempaka",
+      "lat": -3.89306,
+      "lon": 102.2981,
+      "lrr": 21.613,
+      "sce": 73.16,
+      "r2": 0.692,
+      "se": 14.412,
+      "shape": {
+        "n": 3,
+        "range_m": 73.1,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 63.2,
+        "values": [
+          -365.5,
+          -355.6,
+          -292.4
+        ]
+      }
+    },
+    {
+      "id": 1360,
+      "kec": "Gading Cempaka",
+      "lat": -3.89035,
+      "lon": 102.30004,
+      "lrr": 20.913,
+      "sce": 98.16,
+      "r2": 0.882,
+      "se": 5.414,
+      "shape": {
+        "n": 4,
+        "range_m": 98.2,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 53.0,
+        "values": [
+          -390.4,
+          -382.9,
+          -329.9,
+          -292.2
+        ]
+      }
+    },
+    {
+      "id": 1371,
+      "kec": "Gading Cempaka",
+      "lat": -3.8923,
+      "lon": 102.29867,
+      "lrr": 20.906,
+      "sce": 71.72,
+      "r2": 0.643,
+      "se": 15.591,
+      "shape": {
+        "n": 3,
+        "range_m": 71.7,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 65.9,
+        "values": [
+          -371.0,
+          -365.2,
+          -299.3
+        ]
+      }
+    },
+    {
+      "id": 1370,
+      "kec": "Gading Cempaka",
+      "lat": -3.8921,
+      "lon": 102.29879,
+      "lrr": 20.849,
+      "sce": 65.73,
+      "r2": 0.934,
+      "se": 5.521,
+      "shape": {
+        "n": 3,
+        "range_m": 65.8,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 36.8,
+        "values": [
+          -381.1,
+          -352.1,
+          -315.3
+        ]
+      }
+    },
+    {
+      "id": 1562,
+      "kec": "Gading Cempaka",
+      "lat": -3.90074,
+      "lon": 102.29002,
+      "lrr": 20.733,
+      "sce": 58.54,
+      "r2": 0.914,
+      "se": 6.34,
+      "shape": {
+        "n": 3,
+        "range_m": 58.5,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 56.1,
+        "values": [
+          -466.0,
+          -409.9,
+          -407.5
+        ]
+      }
+    },
+    {
+      "id": 1367,
+      "kec": "Gading Cempaka",
+      "lat": -3.89155,
+      "lon": 102.29923,
+      "lrr": 20.59,
+      "sce": 71.8,
+      "r2": 0.584,
+      "se": 17.375,
+      "shape": {
+        "n": 3,
+        "range_m": 71.8,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 70.7,
+        "values": [
+          -376.7,
+          -375.6,
+          -304.9
+        ]
+      }
+    },
+    {
+      "id": 1813,
+      "kec": "Gading Cempaka",
+      "lat": -3.91466,
+      "lon": 102.30162,
+      "lrr": 20.207,
+      "sce": 105.27,
+      "r2": 0.644,
+      "se": 10.617,
+      "shape": {
+        "n": 4,
+        "range_m": 105.3,
+        "monotonic": false,
+        "sign_changes": 1,
+        "max_step_m": 104.3,
+        "values": [
+          -476.0,
+          -371.7,
+          -370.7,
+          -371.1
+        ]
+      }
+    },
+    {
+      "id": 1361,
+      "kec": "Gading Cempaka",
+      "lat": -3.89057,
+      "lon": 102.29996,
+      "lrr": 20.178,
+      "sce": 98.31,
+      "r2": 0.829,
+      "se": 6.481,
+      "shape": {
+        "n": 4,
+        "range_m": 98.3,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 64.3,
+        "values": [
+          -381.6,
+          -380.7,
+          -347.6,
+          -283.3
+        ]
+      }
+    },
+    {
+      "id": 1352,
+      "kec": "Gading Cempaka",
+      "lat": -3.88866,
+      "lon": 102.30082,
+      "lrr": 20.064,
+      "sce": 97.73,
+      "r2": 0.825,
+      "se": 6.545,
+      "shape": {
+        "n": 4,
+        "range_m": 97.8,
+        "monotonic": false,
+        "sign_changes": 1,
+        "max_step_m": 62.9,
+        "values": [
+          -390.6,
+          -391.0,
+          -356.1,
+          -293.2
+        ]
+      }
+    },
+    {
+      "id": 1426,
+      "kec": "Gading Cempaka",
+      "lat": -3.90021,
+      "lon": 102.29005,
+      "lrr": 19.984,
+      "sce": 61.81,
+      "r2": 0.975,
+      "se": 3.22,
+      "shape": {
+        "n": 3,
+        "range_m": 61.8,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 32.5,
+        "values": [
+          -391.2,
+          -358.7,
+          -329.4
+        ]
+      }
+    },
+    {
+      "id": 1561,
+      "kec": "Gading Cempaka",
+      "lat": -3.90077,
+      "lon": 102.2897,
+      "lrr": 19.971,
+      "sce": 61.77,
+      "r2": 0.975,
+      "se": 3.224,
+      "shape": {
+        "n": 3,
+        "range_m": 61.8,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 32.5,
+        "values": [
+          -476.2,
+          -443.7,
+          -414.4
+        ]
+      }
+    },
+    {
+      "id": 1357,
+      "kec": "Gading Cempaka",
+      "lat": -3.8897,
+      "lon": 102.30032,
+      "lrr": 19.483,
+      "sce": 99.39,
+      "r2": 0.953,
+      "se": 3.044,
+      "shape": {
+        "n": 4,
+        "range_m": 99.4,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 58.7,
+        "values": [
+          -395.1,
+          -364.0,
+          -354.4,
+          -295.7
+        ]
+      }
+    },
+    {
+      "id": 1358,
+      "kec": "Gading Cempaka",
+      "lat": -3.88993,
+      "lon": 102.30025,
+      "lrr": 19.255,
+      "sce": 94.25,
+      "r2": 0.824,
+      "se": 6.284,
+      "shape": {
+        "n": 4,
+        "range_m": 94.2,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 63.6,
+        "values": [
+          -382.0,
+          -380.8,
+          -351.4,
+          -287.8
+        ]
+      }
+    },
+    {
+      "id": 1354,
+      "kec": "Gading Cempaka",
+      "lat": -3.88906,
+      "lon": 102.30062,
+      "lrr": 19.133,
+      "sce": 93.4,
+      "r2": 0.82,
+      "se": 6.343,
+      "shape": {
+        "n": 4,
+        "range_m": 93.4,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 62.7,
+        "values": [
+          -395.8,
+          -395.6,
+          -365.1,
+          -302.4
+        ]
+      }
+    },
+    {
+      "id": 1374,
+      "kec": "Gading Cempaka",
+      "lat": -3.89286,
+      "lon": 102.29823,
+      "lrr": 19.112,
+      "sce": 60.63,
+      "r2": 0.918,
+      "se": 5.701,
+      "shape": {
+        "n": 3,
+        "range_m": 60.7,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 35.6,
+        "values": [
+          -371.4,
+          -346.3,
+          -310.7
+        ]
+      }
+    },
+    {
+      "id": 1425,
+      "kec": "Gading Cempaka",
+      "lat": -3.90024,
+      "lon": 102.29009,
+      "lrr": 18.947,
+      "sce": 53.54,
+      "r2": 0.916,
+      "se": 5.722,
+      "shape": {
+        "n": 3,
+        "range_m": 53.5,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 51.1,
+        "values": [
+          -391.0,
+          -339.9,
+          -337.5
+        ]
+      }
+    },
+    {
+      "id": 1768,
+      "kec": "Gading Cempaka",
+      "lat": -3.90802,
+      "lon": 102.30303,
+      "lrr": 17.141,
+      "sce": 91.25,
+      "r2": 0.626,
+      "se": 9.359,
+      "shape": {
+        "n": 4,
+        "range_m": 91.3,
+        "monotonic": false,
+        "sign_changes": 1,
+        "max_step_m": 90.3,
+        "values": [
+          -447.5,
+          -357.2,
+          -356.2,
+          -358.5
+        ]
+      }
+    },
+    {
+      "id": 1771,
+      "kec": "Gading Cempaka",
+      "lat": -3.90798,
+      "lon": 102.3026,
+      "lrr": 16.038,
+      "sce": 119.42,
+      "r2": 0.418,
+      "se": 18.911,
+      "shape": {
+        "n": 3,
+        "range_m": 119.5,
+        "monotonic": false,
+        "sign_changes": 1,
+        "max_step_m": 119.5,
+        "values": [
+          -382.5,
+          -263.0,
+          -291.3
+        ]
+      }
+    },
+    {
+      "id": 1355,
+      "kec": "Gading Cempaka",
+      "lat": -3.88928,
+      "lon": 102.30054,
+      "lrr": 15.645,
+      "sce": 74.45,
+      "r2": 0.848,
+      "se": 4.691,
+      "shape": {
+        "n": 4,
+        "range_m": 74.4,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 39.6,
+        "values": [
+          -385.9,
+          -385.6,
+          -351.1,
+          -311.5
+        ]
+      }
+    },
+    {
+      "id": 1348,
+      "kec": "Gading Cempaka",
+      "lat": -3.88781,
+      "lon": 102.30113,
+      "lrr": 15.522,
+      "sce": 68.66,
+      "r2": 0.732,
+      "se": 6.636,
+      "shape": {
+        "n": 4,
+        "range_m": 68.6,
+        "monotonic": false,
+        "sign_changes": 1,
+        "max_step_m": 62.2,
+        "values": [
+          -395.4,
+          -395.8,
+          -333.6,
+          -327.2
+        ]
+      }
+    },
+    {
+      "id": 1356,
+      "kec": "Gading Cempaka",
+      "lat": -3.8895,
+      "lon": 102.30046,
+      "lrr": 15.01,
+      "sce": 71.56,
+      "r2": 0.846,
+      "se": 4.532,
+      "shape": {
+        "n": 4,
+        "range_m": 71.5,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 38.9,
+        "values": [
+          -377.2,
+          -377.1,
+          -344.6,
+          -305.7
+        ]
+      }
+    },
+    {
+      "id": 1347,
+      "kec": "Gading Cempaka",
+      "lat": -3.88761,
+      "lon": 102.30125,
+      "lrr": 14.81,
+      "sce": 91.95,
+      "r2": 0.588,
+      "se": 8.757,
+      "shape": {
+        "n": 4,
+        "range_m": 91.9,
+        "monotonic": false,
+        "sign_changes": 1,
+        "max_step_m": 62.5,
+        "values": [
+          -377.6,
+          -405.0,
+          -342.5,
+          -313.1
+        ]
+      }
+    },
+    {
+      "id": 1353,
+      "kec": "Gading Cempaka",
+      "lat": -3.88886,
+      "lon": 102.30076,
+      "lrr": 14.448,
+      "sce": 68.83,
+      "r2": 0.844,
+      "se": 4.385,
+      "shape": {
+        "n": 4,
+        "range_m": 68.9,
+        "monotonic": false,
+        "sign_changes": 1,
+        "max_step_m": 37.2,
+        "values": [
+          -379.2,
+          -379.3,
+          -347.6,
+          -310.4
+        ]
+      }
+    },
+    {
+      "id": 1372,
+      "kec": "Gading Cempaka",
+      "lat": -3.89251,
+      "lon": 102.29855,
+      "lrr": 14.376,
+      "sce": 49.84,
+      "r2": 0.605,
+      "se": 11.619,
+      "shape": {
+        "n": 3,
+        "range_m": 49.8,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 47.9,
+        "values": [
+          -353.6,
+          -351.7,
+          -303.8
+        ]
+      }
+    },
+    {
+      "id": 1349,
+      "kec": "Gading Cempaka",
+      "lat": -3.88804,
+      "lon": 102.30107,
+      "lrr": 13.814,
+      "sce": 65.98,
+      "r2": 0.842,
+      "se": 4.232,
+      "shape": {
+        "n": 4,
+        "range_m": 66.0,
+        "monotonic": false,
+        "sign_changes": 1,
+        "max_step_m": 34.9,
+        "values": [
+          -386.2,
+          -386.6,
+          -355.5,
+          -320.6
+        ]
+      }
+    },
+    {
+      "id": 1346,
+      "kec": "Gading Cempaka",
+      "lat": -3.88741,
+      "lon": 102.3013,
+      "lrr": 13.691,
+      "sce": 65.61,
+      "r2": 0.834,
+      "se": 4.324,
+      "shape": {
+        "n": 4,
+        "range_m": 65.6,
+        "monotonic": false,
+        "sign_changes": 1,
+        "max_step_m": 34.3,
+        "values": [
+          -385.3,
+          -386.6,
+          -352.3,
+          -321.0
+        ]
+      }
+    },
+    {
+      "id": 1350,
+      "kec": "Gading Cempaka",
+      "lat": -3.88827,
+      "lon": 102.301,
+      "lrr": 13.044,
+      "sce": 62.45,
+      "r2": 0.839,
+      "se": 4.045,
+      "shape": {
+        "n": 4,
+        "range_m": 62.5,
+        "monotonic": false,
+        "sign_changes": 1,
+        "max_step_m": 31.9,
+        "values": [
+          -377.6,
+          -378.4,
+          -347.8,
+          -315.9
+        ]
+      }
+    },
+    {
+      "id": 1330,
+      "kec": "Gading Cempaka",
+      "lat": -3.88387,
+      "lon": 102.30211,
+      "lrr": 12.948,
+      "sce": 62.65,
+      "r2": 0.834,
+      "se": 4.083,
+      "shape": {
+        "n": 4,
+        "range_m": 62.6,
+        "monotonic": false,
+        "sign_changes": 1,
+        "max_step_m": 36.0,
+        "values": [
+          -390.6,
+          -391.2,
+          -364.6,
+          -328.6
+        ]
+      }
+    },
+    {
+      "id": 1342,
+      "kec": "Gading Cempaka",
+      "lat": -3.88654,
+      "lon": 102.30157,
+      "lrr": 12.601,
+      "sce": 60.08,
+      "r2": 0.842,
+      "se": 3.866,
+      "shape": {
+        "n": 4,
+        "range_m": 60.0,
+        "monotonic": false,
+        "sign_changes": 1,
+        "max_step_m": 30.6,
+        "values": [
+          -380.9,
+          -381.3,
+          -351.9,
+          -321.3
+        ]
+      }
+    },
+    {
+      "id": 1341,
+      "kec": "Gading Cempaka",
+      "lat": -3.8863,
+      "lon": 102.30161,
+      "lrr": 12.589,
+      "sce": 59.72,
+      "r2": 0.843,
+      "se": 3.837,
+      "shape": {
+        "n": 4,
+        "range_m": 59.8,
+        "monotonic": false,
+        "sign_changes": 1,
+        "max_step_m": 30.1,
+        "values": [
+          -390.6,
+          -390.9,
+          -360.8,
+          -331.1
+        ]
+      }
+    },
+    {
+      "id": 1329,
+      "kec": "Gading Cempaka",
+      "lat": -3.88367,
+      "lon": 102.30214,
+      "lrr": 12.013,
+      "sce": 57.7,
+      "r2": 0.838,
+      "se": 3.736,
+      "shape": {
+        "n": 4,
+        "range_m": 57.7,
+        "monotonic": false,
+        "sign_changes": 1,
+        "max_step_m": 30.6,
+        "values": [
+          -390.4,
+          -391.0,
+          -363.9,
+          -333.3
+        ]
+      }
+    },
+    {
+      "id": 1351,
+      "kec": "Gading Cempaka",
+      "lat": -3.8885,
+      "lon": 102.30094,
+      "lrr": 11.831,
+      "sce": 61.58,
+      "r2": 0.662,
+      "se": 5.972,
+      "shape": {
+        "n": 4,
+        "range_m": 61.6,
+        "monotonic": false,
+        "sign_changes": 1,
+        "max_step_m": 58.8,
+        "values": [
+          -368.0,
+          -368.6,
+          -365.8,
+          -307.0
+        ]
+      }
+    },
+    {
+      "id": 1344,
+      "kec": "Gading Cempaka",
+      "lat": -3.887,
+      "lon": 102.30147,
+      "lrr": 11.624,
+      "sce": 61.65,
+      "r2": 0.657,
+      "se": 5.935,
+      "shape": {
+        "n": 4,
+        "range_m": 61.6,
+        "monotonic": false,
+        "sign_changes": 1,
+        "max_step_m": 57.5,
+        "values": [
+          -367.8,
+          -369.8,
+          -365.7,
+          -308.2
+        ]
+      }
+    },
+    {
+      "id": 1343,
+      "kec": "Gading Cempaka",
+      "lat": -3.88677,
+      "lon": 102.30151,
+      "lrr": 11.481,
+      "sce": 60.53,
+      "r2": 0.653,
+      "se": 5.912,
+      "shape": {
+        "n": 4,
+        "range_m": 60.5,
+        "monotonic": false,
+        "sign_changes": 1,
+        "max_step_m": 57.6,
+        "values": [
+          -376.8,
+          -378.2,
+          -375.3,
+          -317.7
+        ]
+      }
+    },
+    {
+      "id": 1625,
+      "kec": "Gading Cempaka",
+      "lat": -3.89516,
+      "lon": 102.30163,
+      "lrr": 11.144,
+      "sce": 53.08,
+      "r2": 0.856,
+      "se": 4.569,
+      "shape": {
+        "n": 3,
+        "range_m": 53.1,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 51.9,
+        "values": [
+          -462.4,
+          -461.2,
+          -409.3
+        ]
+      }
+    },
+    {
+      "id": 1926,
+      "kec": "Gading Cempaka",
+      "lat": -3.92158,
+      "lon": 102.28096,
+      "lrr": 11.084,
+      "sce": 59.98,
+      "r2": 0.663,
+      "se": 7.896,
+      "shape": {
+        "n": 3,
+        "range_m": 60.0,
+        "monotonic": true,
+        "sign_changes": 0,
+        "max_step_m": 58.7,
+        "values": [
+          -322.5,
+          -263.8,
+          -262.5
+        ]
+      }
+    },
+    {
+      "id": 1331,
+      "kec": "Gading Cempaka",
+      "lat": -3.88411,
+      "lon": 102.30209,
+      "lrr": 10.85,
+      "sce": 56.92,
+      "r2": 0.643,
+      "se": 5.719,
+      "shape": {
+        "n": 4,
+        "range_m": 56.9,
+        "monotonic": false,
+        "sign_changes": 1,
+        "max_step_m": 55.8,
+        "values": [
+          -385.8,
+          -386.5,
+          -385.4,
+          -329.6
+        ]
+      }
+    }
+  ]
+}

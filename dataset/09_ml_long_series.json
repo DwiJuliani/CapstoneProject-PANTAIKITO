@@ -1,0 +1,114 @@
+{
+  "scope": {
+    "years": [
+      1996,
+      2001,
+      2006,
+      2010,
+      2018,
+      2021,
+      2023,
+      2024,
+      2026
+    ],
+    "n_transects": 2332,
+    "source": "dist/shoreline_points.csv",
+    "note": "Seri panjang mencakup sembilan observasi namun menggabungkan dua keluarga sensor berbeda. Uji ini memeriksa apakah jumlah observasi yang lebih banyak menghasilkan model yang lebih baik."
+  },
+  "signal_strength": {
+    "1996-2001": {
+      "n": 2110,
+      "mean": -0.301,
+      "sd": 4.827,
+      "ratio": 0.062,
+      "era": "L5/L7 (NDWI)",
+      "sensor_boundary": false
+    },
+    "2001-2006": {
+      "n": 2137,
+      "mean": 1.151,
+      "sd": 3.635,
+      "ratio": 0.317,
+      "era": "L5/L7 (NDWI)",
+      "sensor_boundary": false
+    },
+    "2006-2010": {
+      "n": 2125,
+      "mean": -0.687,
+      "sd": 5.486,
+      "ratio": 0.125,
+      "era": "L5/L7 (NDWI)",
+      "sensor_boundary": false
+    },
+    "2010-2018": {
+      "n": 1983,
+      "mean": 0.241,
+      "sd": 5.328,
+      "ratio": 0.045,
+      "era": "L5/L7 (NDWI)",
+      "sensor_boundary": false
+    },
+    "2018-2021": {
+      "n": 2007,
+      "mean": -3.4,
+      "sd": 11.915,
+      "ratio": 0.285,
+      "era": "L8/L9+S2 (MNDWI)",
+      "sensor_boundary": true
+    },
+    "2021-2023": {
+      "n": 2244,
+      "mean": -5.943,
+      "sd": 12.684,
+      "ratio": 0.469,
+      "era": "L8/L9+S2 (MNDWI)",
+      "sensor_boundary": false
+    },
+    "2023-2024": {
+      "n": 2205,
+      "mean": 6.862,
+      "sd": 17.546,
+      "ratio": 0.391,
+      "era": "L8/L9+S2 (MNDWI)",
+      "sensor_boundary": false
+    },
+    "2024-2026": {
+      "n": 2166,
+      "mean": -1.884,
+      "sd": 11.4,
+      "ratio": 0.165,
+      "era": "L8/L9+S2 (MNDWI)",
+      "sensor_boundary": false
+    }
+  },
+  "results": {
+    "all": {
+      "label": "seluruh seri",
+      "n_test": 2332,
+      "mae_m": 17.46,
+      "rmse_m": 29.08,
+      "baseline_m": 12.85,
+      "improvement_m": -4.61
+    },
+    "era_a": {
+      "label": "era A (1996-2018, L5/L7)",
+      "n_test": 2188,
+      "mae_m": 32.38,
+      "rmse_m": 43.84,
+      "baseline_m": 30.97,
+      "improvement_m": -1.41
+    },
+    "era_b": {
+      "label": "era B (2021-2026, L8/L9+S2)",
+      "n_test": 2240,
+      "mae_m": 18.66,
+      "rmse_m": 32.92,
+      "baseline_m": 11.7,
+      "improvement_m": -6.96
+    }
+  },
+  "conclusion": {
+    "beats_baseline": false,
+    "note": "Menambah observasi dari empat menjadi sembilan tidak menghasilkan model yang mengalahkan baseline persist."
+  }
+}

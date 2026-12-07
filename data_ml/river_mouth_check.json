@@ -1,0 +1,15 @@
+{
+  "n_in_box": 237,
+  "n_outside": 934,
+  "dist_to_shoreline_deg": {
+    "box_median": 0.00011,
+    "rest_median": 1e-05,
+    "ratio": 11.0
+  },
+  "dist_metres": {
+    "box_median": 12,
+    "rest_median": 1
+  },
+  "longitude_offset_m": 948,
+  "inland": true
+}

@@ -1,0 +1,17 @@
+{
+  "finding": "Filter berbasis isolasi lingkungan gagal karena 70 transect muara itu bertetangga satu sama lain: median SCE lingkungannya ikut tinggi, sehingga syarat isolasi tidak terpenuhi. Pemisah yang benar adalah lokasi spasial (satu gugus), bukan isolasi.",
+  "n_audit": 70,
+  "pass_sce": 61,
+  "pass_monotonic": 50,
+  "pass_isolated": 4,
+  "box": {
+    "lat": [
+      -3.9216,
+      -3.8837
+    ],
+    "lon": [
+      102.281,
+      102.303
+    ]
+  }
+}

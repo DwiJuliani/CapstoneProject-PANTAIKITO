@@ -1,0 +1,26 @@
+LAPORAN MODEL — diukur pada data uji, bukan diklaim
+==============================================================
+transect          : 1147
+observasi per titik: [3, 4]
+
+MODEL 1 — posisi garis pantai satu langkah ke depan
+  MAE uji            : 18.67 m
+  RMSE uji           : 34.22 m
+  bias uji           : -2.96 m
+  baseline persist   : 12.72 m
+  selisih dari basis : -5.95 m
+
+  MAE uji per kecamatan:
+    Gading Cempaka           24.29 m  (n=636)
+    Teluk Segara             17.64 m  (n=137)
+    Ratu Agung               13.66 m  (n=35)
+    Ratu Samban               9.64 m  (n=46)
+    Kampung Melayu            9.14 m  (n=204)
+    Muara Bangka Hulu         8.63 m  (n=89)
+
+MODEL 2 — proyeksi linier (ekstrapolasi)
+  pita ketidakpastian 2030 : ±37.3 m
+  pita ketidakpastian 2035 : ±56.0 m
+
+  proyeksi 2030: abrasi 88.83 ha, akresi 106.85 ha, net +18.02 ha
+  proyeksi 2035: abrasi 199.17 ha, akresi 214.81 ha, net +15.64 ha

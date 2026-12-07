@@ -1,0 +1,27 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Credentials — never commit
+.env
+*.key
+*.pem
+*service-account*.json
+credentials.json
+.bengkulu-admin-secret
+.bengkulu-admin-pass
+
+# Editor / OS
+.vscode/settings.json
+.DS_Store
+Thumbs.db
+
+# Local scratch
+*.log
+tmp/

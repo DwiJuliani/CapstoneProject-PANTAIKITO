@@ -1,0 +1,134 @@
+{
+ "summary": {
+  "n": 1147,
+  "mean": -0.041436791630340024,
+  "median": -0.177,
+  "eroding": 779,
+  "p10": -5.7786,
+  "p90": 5.407200000000006,
+  "observations": [
+   2021,
+   2023,
+   2024,
+   2026
+  ],
+  "erodingPct": 67.9,
+  "accreting": 368
+ },
+ "periods": [
+  {
+   "period": "2021-2023",
+   "n": 1137,
+   "mean": -6.921899736147758,
+   "median": -1.7,
+   "erodingPct": 79.4
+  },
+  {
+   "period": "2023-2024",
+   "n": 1111,
+   "mean": 7.134473447344734,
+   "median": 0.7,
+   "erodingPct": 19.8
+  },
+  {
+   "period": "2024-2026",
+   "n": 1076,
+   "mean": -3.128810408921933,
+   "median": -0.5,
+   "erodingPct": 64.4
+  }
+ ],
+ "waves": [
+  {
+   "lat": -3.66,
+   "lon": 102.1,
+   "hours": 43125,
+   "mean": 1.269,
+   "p50": 1.22,
+   "p90": 1.7,
+   "p99": 2.12,
+   "max": 3.4
+  },
+  {
+   "lat": -3.75,
+   "lon": 102.1,
+   "hours": 43125,
+   "mean": 1.389,
+   "p50": 1.34,
+   "p90": 1.86,
+   "p99": 2.34,
+   "max": 3.66
+  },
+  {
+   "lat": -3.83,
+   "lon": 102.1,
+   "hours": 43125,
+   "mean": 1.475,
+   "p50": 1.44,
+   "p90": 1.98,
+   "p99": 2.48,
+   "max": 3.82
+  },
+  {
+   "lat": -3.92,
+   "lon": 102.1,
+   "hours": 43125,
+   "mean": 1.528,
+   "p50": 1.48,
+   "p90": 2.04,
+   "p99": 2.56,
+   "max": 3.88
+  },
+  {
+   "lat": -4.0,
+   "lon": 102.1,
+   "hours": 43125,
+   "mean": 1.574,
+   "p50": 1.52,
+   "p90": 2.1,
+   "p99": 2.64,
+   "max": 3.94
+  }
+ ],
+ "meta": {
+  "title": "Monitoring Kemunduran Garis Pantai Kota Bengkulu",
+  "window": "2021-2026",
+  "crs": "WGS 84 / EPSG:4326",
+  "sensor": "Landsat 8/9 + Sentinel-2 (MNDWI); histori 1996-2018 Landsat 5/7 (NDWI)",
+  "bounds": [
+   [
+    -3.98151,
+    102.21903
+   ],
+   [
+    -3.75487,
+    102.35189
+   ]
+  ],
+  "areaRecheck": {
+   "file": {
+    "n": 1122,
+    "abrasi": 127.03,
+    "akresi": 52.09,
+    "net": -74.94
+   },
+   "from_ys": {
+    "n": 1102,
+    "abrasi": 118.53,
+    "akresi": 51.55,
+    "net": -66.98
+   },
+   "from_nsm": {
+    "n": 1147,
+    "abrasi": 119.46,
+    "akresi": 83.68,
+    "net": -35.78
+   }
+  },
+  "integrity": {
+   "compared": 4507,
+   "mismatched": 0,
+   "no_coordinate": 0
+  }
+ }
+}

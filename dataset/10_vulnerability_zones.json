@@ -1,0 +1,4824 @@
+{
+  "purpose": "Zonasi kerentanan pantai setelah transect muara dikeluarkan. Audit membuktikan transect di kotak muara berada 948 m ke arah darat dari garis pantai laut dan mengukur migrasi alur sungai, bukan perubahan garis pantai.",
+  "excluded_box": {
+    "lat": [
+      -3.9216,
+      -3.8837
+    ],
+    "lon": [
+      102.281,
+      102.303
+    ]
+  },
+  "n_excluded": 217,
+  "n_coastal": 930,
+  "features": [
+    "lrr",
+    "sce",
+    "r2"
+  ],
+  "chosen_k": 4,
+  "silhouette": 0.4768,
+  "k_search": {
+    "2": {
+      "silhouette": 0.4223,
+      "shares": [
+        27.5,
+        72.5
+      ],
+      "balanced": true
+    },
+    "3": {
+      "silhouette": 0.4445,
+      "shares": [
+        25.1,
+        43.3,
+        31.6
+      ],
+      "balanced": true
+    },
+    "4": {
+      "silhouette": 0.4768,
+      "shares": [
+        5.8,
+        41.4,
+        28.6,
+        24.2
+      ],
+      "balanced": true
+    },
+    "5": {
+      "silhouette": 0.4908,
+      "shares": [
+        41.1,
+        5.8,
+        27.3,
+        25.2,
+        0.6
+      ],
+      "balanced": false
+    }
+  },
+  "stats_all": {
+    "n": 1147,
+    "median_lrr": -0.177,
+    "mean_lrr": -0.041,
+    "eroding_pct": 67.9,
+    "abrasi_ha": 119.46,
+    "akresi_ha": 83.68,
+    "net_ha": -35.78
+  },
+  "stats_coastal": {
+    "n": 930,
+    "median_lrr": -0.232,
+    "mean_lrr": -1.405,
+    "eroding_pct": 73.9,
+    "abrasi_ha": 92.86,
+    "akresi_ha": 16.45,
+    "net_ha": -76.41
+  },
+  "zones": [
+    {
+      "cluster": 3,
+      "n": 225,
+      "pct": 24.2,
+      "median_lrr": -5.532,
+      "mean_lrr": -6.291,
+      "mean_sce": 37.3,
+      "mean_r2": 0.538,
+      "eroding_pct": 100.0,
+      "p10_lrr": -8.12,
+      "p90_lrr": -4.103,
+      "severity": 5.532,
+      "label": "Rentan tinggi"
+    },
+    {
+      "cluster": 2,
+      "n": 266,
+      "pct": 28.6,
+      "median_lrr": -0.334,
+      "mean_lrr": -0.696,
+      "mean_sce": 4.8,
+      "mean_r2": 0.632,
+      "eroding_pct": 88.7,
+      "p10_lrr": -2.678,
+      "p90_lrr": 0.092,
+      "severity": 0.296,
+      "label": "Rentan sedang"
+    },
+    {
+      "cluster": 1,
+      "n": 385,
+      "pct": 41.4,
+      "median_lrr": -0.027,
+      "mean_lrr": -0.034,
+      "mean_sce": 9.0,
+      "mean_r2": 0.108,
+      "eroding_pct": 58.7,
+      "p10_lrr": -0.347,
+      "p90_lrr": 0.653,
+      "severity": 0.016,
+      "label": "Rentan rendah"
+    },
+    {
+      "cluster": 0,
+      "n": 54,
+      "pct": 5.8,
+      "median_lrr": 5.643,
+      "mean_lrr": 5.689,
+      "mean_sce": 44.8,
+      "mean_r2": 0.467,
+      "eroding_pct": 0.0,
+      "p10_lrr": 2.948,
+      "p90_lrr": 7.595,
+      "severity": 0.0,
+      "label": "Stabil / akresi"
+    }
+  ],
+  "zone_by_kecamatan": {
+    "Muara Bangka Hulu": {
+      "Rentan sedang": 54,
+      "Rentan tinggi": 24,
+      "Rentan rendah": 11
+    },
+    "Teluk Segara": {
+      "Rentan rendah": 37,
+      "Rentan sedang": 36,
+      "Rentan tinggi": 64
+    },
+    "Ratu Samban": {
+      "Rentan tinggi": 16,
+      "Rentan sedang": 29,
+      "Rentan rendah": 1
+    },
+    "Ratu Agung": {
+      "Rentan sedang": 16,
+      "Rentan tinggi": 17,
+      "Rentan rendah": 2
+    },
+    "Gading Cempaka": {
+      "Rentan tinggi": 64,
+      "Rentan rendah": 213,
+      "Stabil / akresi": 51,
+      "Rentan sedang": 91
+    },
+    "Kampung Melayu": {
+      "Rentan tinggi": 40,
+      "Rentan sedang": 40,
+      "Rentan rendah": 121,
+      "Stabil / akresi": 3
+    }
+  },
+  "zone_of": {
+    "969": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "970": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "971": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "972": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "973": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "974": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "975": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "976": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "977": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "978": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "979": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "980": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "981": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "982": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "983": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "984": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "985": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "986": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "987": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "988": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "989": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "990": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "991": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "992": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "993": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "994": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "995": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "996": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "997": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "998": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "999": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1000": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1001": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1002": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1003": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1004": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1005": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1006": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1007": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1008": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1009": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1010": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1011": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1012": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1013": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1014": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1015": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1016": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1017": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1018": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1019": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1020": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1021": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1022": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1023": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1024": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1025": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1026": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1027": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1028": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1029": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1030": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1031": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1032": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1033": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1034": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1035": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1036": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1037": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1038": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1039": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1040": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1041": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1042": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1043": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1044": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1045": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1046": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1047": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1048": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1049": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1050": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1051": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1052": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1053": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1054": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1055": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1056": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1057": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1058": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1059": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1060": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1061": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1062": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1063": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1064": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1065": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1066": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1067": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1068": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1069": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1070": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1071": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1072": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1073": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1074": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1075": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1076": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1077": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1078": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1079": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1080": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1081": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1082": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1083": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1084": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1085": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1086": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1087": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1088": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1089": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1090": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1091": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1092": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1093": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1094": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1095": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1096": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1097": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1098": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1099": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1100": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1101": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1102": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1103": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1104": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1105": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1106": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1107": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1108": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1109": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1110": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1111": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1112": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1113": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1114": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1115": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1116": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1117": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1118": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1119": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1120": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1121": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1122": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1123": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1124": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1125": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1128": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1129": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1134": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1135": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1136": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1137": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1138": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1139": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1140": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1141": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1142": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1143": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1144": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1145": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1146": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1147": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1148": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1149": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1150": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1151": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1152": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1153": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1154": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1155": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1156": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1157": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1158": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1159": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1160": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1161": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1162": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1163": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1164": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1165": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1166": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1167": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1168": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1169": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1170": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1171": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1172": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1173": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1174": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1175": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1176": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1177": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1178": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1179": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1180": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1181": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1182": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1183": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1184": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1185": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1186": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1187": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1188": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1189": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1190": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1191": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1192": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1193": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1194": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1195": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1196": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1197": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1198": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1199": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1200": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1201": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1202": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1203": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1204": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1205": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1206": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1207": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1208": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1209": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1210": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1211": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1212": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1213": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1214": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1215": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1216": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1217": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1218": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1219": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1220": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1221": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1222": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1223": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1224": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1225": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1226": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1227": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1228": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1229": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1230": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1231": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1232": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1233": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1234": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1235": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1236": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1237": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1238": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1239": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1240": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1241": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1242": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1243": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1244": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1245": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1246": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1247": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1248": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1249": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1250": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1251": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1252": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1253": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1254": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1255": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1256": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1257": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1258": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1259": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1260": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1261": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1262": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1263": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1264": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1265": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1266": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1267": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1268": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1269": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1270": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1271": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1272": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1273": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1274": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1275": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1276": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1277": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1278": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1279": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1280": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1281": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1282": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1283": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1284": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1285": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1286": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1287": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1288": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1289": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1290": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1291": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1292": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1293": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1294": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1295": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1296": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1297": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1298": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1299": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1300": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1301": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1302": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1303": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1304": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1305": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1306": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1307": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1308": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1309": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "1310": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "1311": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "1312": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "1313": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "1314": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "1315": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "1316": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "1317": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "1318": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "1319": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "1320": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "1321": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "1322": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "1323": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "1324": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "1325": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "1326": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "1327": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "1328": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "1329": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "1470": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1473": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1488": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1489": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1490": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1491": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1492": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1506": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1507": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1508": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1509": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1633": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1651": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1653": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1654": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1655": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1657": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1658": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1659": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1660": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1661": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1662": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1663": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1664": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1665": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1666": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1667": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1668": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1669": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1670": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1671": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1672": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1673": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1674": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1675": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1676": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1677": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1678": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1679": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1680": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1681": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1682": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1683": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1684": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1685": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1686": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1687": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1688": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1689": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1690": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1691": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1692": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1693": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1694": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1695": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "1696": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1703": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "1704": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1705": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1706": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1707": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1708": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1709": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1710": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1711": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1712": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1713": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1714": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1715": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1716": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1717": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1718": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1719": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1720": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1721": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1722": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1723": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "1724": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1725": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1726": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1727": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1728": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1729": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1730": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1731": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "1732": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "1733": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "1734": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "1735": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "1736": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1737": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1738": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1739": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1740": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1741": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1742": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1743": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1744": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1745": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1746": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1747": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1748": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1749": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1750": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "1751": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "1752": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "1753": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1758": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1764": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1765": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1766": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "1767": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1768": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "1770": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1778": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1779": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1782": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1783": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "1784": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1785": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1786": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1787": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1788": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1789": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1790": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1791": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1792": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1793": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1794": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1795": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1796": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1797": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1798": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1799": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1800": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1801": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1861": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1862": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1863": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1864": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1865": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1866": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1867": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1868": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1869": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1870": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1871": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1872": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1873": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1874": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1875": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1876": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1877": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1878": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1879": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1880": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1881": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1882": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1883": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1884": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1885": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1886": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1887": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1888": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "1889": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "1890": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "1891": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "1892": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1893": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1910": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1911": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1926": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "1928": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1929": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1936": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1938": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1945": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1947": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1952": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "1953": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "1961": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "1987": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2061": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2062": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2064": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2066": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2067": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2068": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2069": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2070": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2071": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2072": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2073": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2074": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2075": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2076": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2077": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2078": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2079": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2080": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2081": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2082": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2083": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2084": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2085": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2086": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2087": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2088": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2089": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2090": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2091": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2092": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2093": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2094": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2095": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2096": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2097": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2098": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2099": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2100": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2101": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2102": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2103": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2104": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2105": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2106": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2107": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2108": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2109": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2110": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2111": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2112": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2113": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2114": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2115": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2116": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2117": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2118": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2119": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2120": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "2121": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2122": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "2123": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2124": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "2125": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2126": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2127": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2128": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2129": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2130": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2131": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2132": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2133": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2134": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2135": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2136": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2137": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2139": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2140": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2141": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2142": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2143": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "2144": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2145": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2146": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "2147": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2148": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2149": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2150": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2151": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "2152": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2153": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "2154": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2155": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2156": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2157": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2158": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2159": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2160": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2161": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "2162": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2163": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "2164": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2165": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2166": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2167": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2168": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2169": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2170": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2171": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2172": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2173": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2174": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2175": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2176": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2177": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2178": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2179": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2180": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2181": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2182": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2183": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2184": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2185": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2186": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2187": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2188": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2189": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2190": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2191": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2192": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2193": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2194": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2195": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2196": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2197": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2198": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2199": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2200": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2201": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2202": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2203": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2204": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2205": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2206": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2207": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2208": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2209": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2210": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2211": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2212": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2213": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2214": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2215": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2216": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "2217": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "2218": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2219": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2220": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2221": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2222": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2223": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2224": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2225": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2226": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2227": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2228": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2229": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2230": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2231": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2232": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2233": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2234": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2235": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2236": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2237": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2238": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2239": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2240": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2241": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2242": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2243": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2244": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2245": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2246": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2247": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2248": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2249": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2250": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2251": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2252": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2253": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2254": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2255": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2256": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2257": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2258": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2259": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2260": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2261": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2262": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2263": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2264": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2265": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2266": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2267": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2268": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2269": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2270": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2271": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2272": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2273": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2274": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2275": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2276": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2277": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2278": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2279": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2280": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2281": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2282": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2283": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2284": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2285": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2286": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2287": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2288": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2289": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2290": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2291": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2292": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2293": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2294": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2295": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2296": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2297": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2298": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2299": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2300": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2301": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2302": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2303": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2304": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2305": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2306": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2307": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2308": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2309": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2310": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2311": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2312": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2313": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2314": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2315": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2316": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2317": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2318": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2319": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2320": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2321": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2322": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2323": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2324": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2325": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2326": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2327": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2328": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2329": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2330": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2331": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2332": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2333": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2334": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2335": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2336": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2337": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2338": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2339": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2340": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2341": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2342": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2343": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2344": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2345": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2346": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2347": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2348": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2349": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2350": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2351": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2352": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2353": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2354": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2355": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2356": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2357": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2358": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2359": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2360": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2361": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2362": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2363": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2364": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2365": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2366": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2367": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2368": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2369": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2370": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2371": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2372": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2373": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2374": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2375": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2376": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2377": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2378": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2379": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2380": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2381": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2382": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2383": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2384": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2385": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2386": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2387": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2388": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2389": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2390": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2391": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2392": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2393": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2394": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2395": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2396": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "2400": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2401": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2402": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2403": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2404": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2405": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2406": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2407": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2408": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2409": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2410": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2411": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2412": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2413": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2414": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2415": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2416": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2417": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2418": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2419": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2420": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2421": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2422": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2423": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2424": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2425": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2426": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2427": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2428": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2429": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2430": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2431": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2432": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2433": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "2434": {
+      "zone": 0,
+      "label": "Stabil / akresi",
+      "sev": 0.0
+    },
+    "2435": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2436": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2437": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2438": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2439": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2440": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2441": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2442": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2443": {
+      "zone": 2,
+      "label": "Rentan sedang",
+      "sev": 0.296
+    },
+    "2444": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2445": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2446": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2447": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2448": {
+      "zone": 3,
+      "label": "Rentan tinggi",
+      "sev": 5.532
+    },
+    "2449": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2450": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2451": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2452": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2453": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2454": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2455": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2456": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2457": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2458": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    },
+    "2459": {
+      "zone": 1,
+      "label": "Rentan rendah",
+      "sev": 0.016
+    }
+  }
+}

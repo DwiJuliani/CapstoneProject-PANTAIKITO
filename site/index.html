@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kemunduran Garis Pantai Kota Bengkulu 2021–2026</title>
+<meta name="description" content="Dashboard pemantauan kemunduran garis pantai Kota Bengkulu dari citra Landsat 8/9 dan Sentinel-2, 1.147 transect, window 2021–2026.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230d2238'/%3E%3Cpath d='M2 21c5-5 8 3 14-2s9-1 14-5' stroke='%23f3efe6' stroke-width='2.4' fill='none'/%3E%3Cpath d='M2 26c5-5 8 3 14-2s9-1 14-5' stroke='%23c2412d' stroke-width='2.4' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="style.css?v=20">
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="#peta" aria-label="Beranda, tab peta">
+    <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+      <rect width="32" height="32" rx="3" fill="#f3efe6"/>
+      <path d="M3 17c4-4 7 3 13-1.5s9-1 13-4.5" stroke="#0d2238" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+      <path d="M3 24c4-4 7 3 13-1.5s9-1 13-4.5" stroke="#c2412d" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    </svg>
+    <span><b>Garis Pantai</b><small>Kota Bengkulu</small></span>
+  </a>
+  <nav class="tabs" role="tablist" aria-label="Bagian dashboard">
+    <button class="tab" role="tab" data-tab="peta" aria-selected="true"><i>01</i>Peta</button>
+    <button class="tab" role="tab" data-tab="analisis" aria-selected="false"><i>02</i>Analisis</button>
+    <button class="tab" role="tab" data-tab="kecamatan" aria-selected="false"><i>03</i>Per Kecamatan</button>
+    <button class="tab" role="tab" data-tab="kerentanan" aria-selected="false"><i>04</i>Kerentanan</button>
+    <button class="tab" role="tab" data-tab="pendukung" aria-selected="false"><i>05</i>Data Pendukung</button>
+    <button class="tab" role="tab" data-tab="sumber" aria-selected="false"><i>06</i>Sumber Data</button>
+    <button class="tab" role="tab" data-tab="metode" aria-selected="false"><i>07</i>Metode &amp; Limitasi</button>
+  </nav>
+  <div class="win" id="win" title="Window analisis utama"></div>
+</header>
+
+<!-- 01 PETA ------------------------------------------------------------>
+<main id="peta" class="panel is-active" role="tabpanel">
+  <aside class="rail" id="rail">
+    <div class="rail-head">
+      <div class="kicker">Window 2021–2026 · transect 100 m</div>
+      <h1 id="headline">Pantai mundur</h1>
+      <p id="lede"></p>
+      <button class="rail-toggle" id="railToggle" aria-expanded="false" aria-controls="railScroll">Kontrol</button>
+    </div>
+    <div class="rail-scroll" id="railScroll">
+      <div class="ctl">
+        <label for="metric">Ukuran</label>
+        <select class="sel" id="metric"></select>
+        <p class="hint" id="metricHint"></p>
+      </div>
+      <div class="ctl">
+        <div class="lab">Arah</div>
+        <div class="seg" id="mode" role="group" aria-label="Arah perubahan">
+          <button data-v="all" aria-pressed="true">Semua</button>
+          <button data-v="ero" aria-pressed="false">Mundur</button>
+          <button data-v="acc" aria-pressed="false">Maju</button>
+        </div>
+      </div>
+      <div class="ctl">
+        <label for="kec">Kecamatan</label>
+        <select class="sel" id="kec"></select>
+        <label class="mini" style="margin-top:12px;cursor:pointer;font:500 12.5px var(--sans);letter-spacing:0;text-transform:none;color:var(--ink-2);gap:8px;align-items:center;justify-content:flex-start">
+          <input type="checkbox" id="noMouth"> <span id="noMouthLab">Sembunyikan transect muara</span>
+        </label>
+      </div>
+      <div class="ctl legend" id="legend" aria-live="polite"></div>
+      <div class="ctl">
+        <div class="lab">Garis pantai tahunan</div>
+        <div class="chips" id="years"></div>
+        <div class="mini">
+          <button class="link" id="yrFocus">Fokus 2021–2026</button>
+          <button class="link" id="yrAll">Semua tahun</button>
+          <button class="link" id="yrNone">Kosongkan</button>
+        </div>
+        <p class="hint">Putus-putus: histori 1996–2018, hanya visual.</p>
+      </div>
+    </div>
+  </aside>
+
+  <section class="stage">
+    <div id="map" role="application" aria-label="Peta transect dan garis pantai"></div>
+    <div class="maplegend" id="mapLegend" aria-label="Legenda garis pantai tahunan"></div>
+    <div class="strip">
+      <div class="strip-lab"><span>Profil pantai, utara → selatan</span><span id="stripLab"></span></div>
+      <canvas id="strip" aria-label="Profil seluruh transect berurutan dari utara ke selatan"></canvas>
+      <div class="strip-tip" id="stripTip"></div>
+    </div>
+    <aside class="drawer" id="drawer" aria-label="Detail transect">
+      <button class="drawer-close" id="drawerClose" aria-label="Tutup detail">×</button>
+      <div class="kicker" id="dKick"></div>
+      <h2 id="dTitle"></h2>
+      <div id="dBody"></div>
+    </aside>
+  </section>
+</main>
+
+<!-- 02 ANALISIS -------------------------------------------------------->
+<section id="analisis" class="panel" role="tabpanel"><div class="page" id="analisisBody"></div></section>
+<!-- 03 KECAMATAN ------------------------------------------------------->
+<section id="kecamatan" class="panel" role="tabpanel"><div class="page" id="kecamatanBody"></div></section>
+<!-- 04 KERENTANAN ------------------------------------------------------>
+<section id="kerentanan" class="panel" role="tabpanel"><div class="page" id="kerentananBody"></div></section>
+<!-- 05 DATA PENDUKUNG -------------------------------------------------->
+<section id="pendukung" class="panel" role="tabpanel"><div class="page" id="pendukungBody"></div></section>
+<!-- 06 SUMBER DATA ----------------------------------------------------->
+<section id="sumber" class="panel" role="tabpanel"><div class="page" id="sumberBody"></div></section>
+<!-- 07 METODE ---------------------------------------------------------->
+<section id="metode" class="panel" role="tabpanel"><div class="page" id="metodeBody"></div></section>
+
+<footer class="foot" id="foot"></footer>
+
+<script src="vendor/leaflet.js"></script>
+<script src="vendor/chart.umd.js"></script>
+<script src="data.js?v=5"></script>
+<script src="sources.js?v=1"></script>
+<script src="terrain.js?v=20"></script>
+<script src="app-map.js?v=20"></script>
+<script src="terrain-map.js?v=20"></script>
+<script src="app-pages.js?v=21"></script>
+</body>
+</html>

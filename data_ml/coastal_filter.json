@@ -1,0 +1,29 @@
+{
+  "purpose": "Memisahkan transect muara/sungai dari transect pantai laut. Audit menemukan 70 transect 'akresi ekstrem' terkumpul di satu area muara Gading Cempaka; lintasannya monoton dengan SCE ~90 m, yaitu migrasi alur sungai, bukan perubahan garis pantai.",
+  "method": "Sebuah transect diberi tanda non-pantai bila SCE-nya di atas persentil 90, lintasannya monoton, dan SCE tetangganya kurang dari sepertiganya (artinya perilakunya tidak diikuti transect sekitar).",
+  "sce_p90_m": 60.2,
+  "n_total": 1147,
+  "n_non_coastal": 2,
+  "n_coastal": 1145,
+  "non_coastal_by_kecamatan": {
+    "Gading Cempaka": 2
+  },
+  "non_coastal_ids": [
+    1527,
+    1528
+  ],
+  "stats": {
+    "all": {
+      "n": 1147,
+      "median_lrr": -0.177,
+      "mean_lrr": -0.041,
+      "eroding_pct": 67.9
+    },
+    "coastal": {
+      "n": 1145,
+      "median_lrr": -0.176,
+      "mean_lrr": -0.017,
+      "eroding_pct": 67.9
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Kota Bengkulu coastal strip",
+  "type": "coastal strip fitted to the published shoreline length",
+  "bbox_wgs84": [
+    102.81567,
+    -4.3996,
+    102.84521,
+    -4.37526
+  ],
+  "bbox_order": [
+    "west",
+    "south",
+    "east",
+    "north"
+  ],
+  "alongshore_km": 17.22,
+  "depth_km": 8.39,
+  "land_area_km2": 60.6,
+  "official_area_km2": 144.52,
+  "target_shoreline_km": 17.22,
+  "match_error_pct": 0.0,
+  "reference_line": "OSM water-polygon boundary, mainland segment",
+  "kecamatan_names_from_attribute": [
+    "Muara Bangka Hulu",
+    "Sungai Serut",
+    "Teluk Segara",
+    "Ratu Samban",
+    "Ratu Agung",
+    "Gading Cempaka",
+    "Kampung Melayu",
+    "Singaran Pati",
+    "Selebar"
+  ],
+  "limitation": "Administrative polygons for Kota Bengkulu in the available public datasets are 13-15x too large; the study area is delimited geometrically from the published shoreline length and official area. Kecamatan names are used for labelling only; delineation is by position along the coast."
+}

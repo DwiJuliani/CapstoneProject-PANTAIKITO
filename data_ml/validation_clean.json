@@ -1,0 +1,10 @@
+{
+  "n_locations": 14,
+  "pearson_r": 0.772,
+  "spearman_r": 1.0,
+  "high_ikp_in_vulnerable_zone": 10,
+  "n_high_ikp": 10,
+  "chance_pct": 52.8,
+  "observed_pct": 100.0,
+  "note": "Pemeriksaan kewajaran terhadap penilaian lapangan independen. Bukan akurasi model. Koordinat Zamdial diestimasi dari nama tempat sehingga jarak titik terdekat dicantumkan sebagai indikator ketidakpastian."
+}

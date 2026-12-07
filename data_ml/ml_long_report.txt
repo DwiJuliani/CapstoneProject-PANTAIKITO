@@ -1,0 +1,38 @@
+LAPORAN MODEL — SERI PANJANG (9 observasi, 1996-2026)
+================================================================
+transect : 2332
+tahun    : [1996, 2001, 2006, 2010, 2018, 2021, 2023, 2024, 2026]
+
+Kekuatan sinyal per transisi (m/tahun):
+  1996-2001: rata2 -0.301, simpangan 4.827, rasio 0.062  (L5/L7 (NDWI))
+  2001-2006: rata2 +1.151, simpangan 3.635, rasio 0.317  (L5/L7 (NDWI))
+  2006-2010: rata2 -0.687, simpangan 5.486, rasio 0.125  (L5/L7 (NDWI))
+  2010-2018: rata2 +0.241, simpangan 5.328, rasio 0.045  (L5/L7 (NDWI))
+  2018-2021: rata2 -3.400, simpangan 11.915, rasio 0.285  (L8/L9+S2 (MNDWI)<-- BATAS SENSOR)
+  2021-2023: rata2 -5.943, simpangan 12.684, rasio 0.469  (L8/L9+S2 (MNDWI))
+  2023-2024: rata2 +6.862, simpangan 17.546, rasio 0.391  (L8/L9+S2 (MNDWI))
+  2024-2026: rata2 -1.884, simpangan 11.400, rasio 0.165  (L8/L9+S2 (MNDWI))
+
+Uji satu langkah - seluruh seri
+  n uji      : 2332
+  MAE        : 17.46 m
+  RMSE       : 29.08 m
+  baseline   : 12.85 m
+  selisih    : -4.61 m
+
+Uji satu langkah - era A (1996-2018, L5/L7)
+  n uji      : 2188
+  MAE        : 32.38 m
+  RMSE       : 43.84 m
+  baseline   : 30.97 m
+  selisih    : -1.41 m
+
+Uji satu langkah - era B (2021-2026, L8/L9+S2)
+  n uji      : 2240
+  MAE        : 18.66 m
+  RMSE       : 32.92 m
+  baseline   : 11.70 m
+  selisih    : -6.96 m
+
+KESIMPULAN
+  Menambah observasi dari empat menjadi sembilan tidak menghasilkan model yang mengalahkan baseline persist.

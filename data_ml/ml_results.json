@@ -1,0 +1,139 @@
+{
+  "scope": {
+    "note": "Proyeksi ini adalah ekstrapolasi linier dari laju 2021-2026 yang terukur, bukan keluaran model sekuensial. Empat observasi tidak cukup untuk melatih LSTM; angka apa pun yang dihasilkan model seperti itu tidak akan memiliki isi prediktif.",
+    "observations": [
+      2021,
+      2023,
+      2024,
+      2026
+    ],
+    "n_transects": 1147,
+    "spacing_m": 100.0,
+    "base_year": 2026
+  },
+  "model1": {
+    "task": "posisi garis pantai satu langkah ke depan",
+    "mae_test_m": 18.67,
+    "rmse_test_m": 34.22,
+    "bias_test_m": -2.96,
+    "mae_train_m": 16.0,
+    "baseline_persist_m": 12.72,
+    "improvement_over_baseline_m": -5.95,
+    "n_train": 2213,
+    "n_test": 1147,
+    "per_kecamatan": {
+      "Gading Cempaka": {
+        "mae_m": 24.29,
+        "n": 636
+      },
+      "Teluk Segara": {
+        "mae_m": 17.64,
+        "n": 137
+      },
+      "Ratu Agung": {
+        "mae_m": 13.66,
+        "n": 35
+      },
+      "Ratu Samban": {
+        "mae_m": 9.64,
+        "n": 46
+      },
+      "Kampung Melayu": {
+        "mae_m": 9.14,
+        "n": 204
+      },
+      "Muara Bangka Hulu": {
+        "mae_m": 8.63,
+        "n": 89
+      }
+    }
+  },
+  "model2": {
+    "task": "proyeksi posisi 2030 dan 2035",
+    "band_2030_m": 37.3,
+    "band_2035_m": 56.0,
+    "method": "ekstrapolasi linier dari LRR per transect"
+  },
+  "model3": {
+    "task": "proyeksi luas perubahan per kecamatan",
+    "method": "pergeseran x 100 m jarak antar transect",
+    "per_period": {
+      "2030": {
+        "Gading Cempaka": {
+          "abrasi_ha": 42.17,
+          "akresi_ha": 105.5,
+          "net_ha": 63.33,
+          "n": 636
+        },
+        "Kampung Melayu": {
+          "abrasi_ha": 10.09,
+          "akresi_ha": 1.14,
+          "net_ha": -8.95,
+          "n": 204
+        },
+        "Muara Bangka Hulu": {
+          "abrasi_ha": 7.59,
+          "akresi_ha": 0.03,
+          "net_ha": -7.56,
+          "n": 89
+        },
+        "Ratu Agung": {
+          "abrasi_ha": 4.39,
+          "akresi_ha": 0.0,
+          "net_ha": -4.39,
+          "n": 35
+        },
+        "Ratu Samban": {
+          "abrasi_ha": 4.66,
+          "akresi_ha": 0.02,
+          "net_ha": -4.64,
+          "n": 46
+        },
+        "Teluk Segara": {
+          "abrasi_ha": 19.93,
+          "akresi_ha": 0.16,
+          "net_ha": -19.77,
+          "n": 137
+        }
+      },
+      "2035": {
+        "Gading Cempaka": {
+          "abrasi_ha": 94.19,
+          "akresi_ha": 211.76,
+          "net_ha": 117.57,
+          "n": 636
+        },
+        "Kampung Melayu": {
+          "abrasi_ha": 22.71,
+          "akresi_ha": 2.57,
+          "net_ha": -20.13,
+          "n": 204
+        },
+        "Muara Bangka Hulu": {
+          "abrasi_ha": 17.07,
+          "akresi_ha": 0.07,
+          "net_ha": -17.0,
+          "n": 89
+        },
+        "Ratu Agung": {
+          "abrasi_ha": 9.87,
+          "akresi_ha": 0.0,
+          "net_ha": -9.87,
+          "n": 35
+        },
+        "Ratu Samban": {
+          "abrasi_ha": 10.48,
+          "akresi_ha": 0.04,
+          "net_ha": -10.43,
+          "n": 46
+        },
+        "Teluk Segara": {
+          "abrasi_ha": 44.85,
+          "akresi_ha": 0.37,
+          "net_ha": -44.48,
+          "n": 137
+        }
+      }
+    }
+  }
+}

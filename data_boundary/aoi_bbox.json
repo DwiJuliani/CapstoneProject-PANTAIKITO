@@ -1,0 +1,47 @@
+{
+  "name": "Kota Bengkulu coastal AOI",
+  "type": "bounding box (no reliable administrative polygon available)",
+  "bbox_wgs84": [
+    102.1947,
+    -4.0467,
+    102.4092,
+    -3.7003
+  ],
+  "bbox_order": [
+    "west",
+    "south",
+    "east",
+    "north"
+  ],
+  "box_area_km2": 13335.13,
+  "coastline_inside_km": 266.33,
+  "official_city_area_km2": 144.52,
+  "luaswh_attribute_km2": 150.35,
+  "derivation": {
+    "official_extent": [
+      102.2447,
+      -4.0167,
+      102.3792,
+      -3.7303
+    ],
+    "land_margin_deg": 0.03,
+    "sea_margin_deg": 0.05
+  },
+  "kecamatan_names_from_attribute": [
+    "Muara Bangka Hulu",
+    "Sungai Serut",
+    "Teluk Segara",
+    "Ratu Samban",
+    "Ratu Agung",
+    "Gading Cempaka",
+    "Kampung Melayu",
+    "Singaran Pati",
+    "Selebar"
+  ],
+  "limitation": "Administrative polygons for Kota Bengkulu in the available public datasets are 13-15x too large (1,934-2,198 km2 vs 144.52 km2 official). The study area is therefore delimited geometrically. Kecamatan names are still used for segment labelling, but delineation is by position along the coast.",
+  "sources_audited": {
+    "BIG 50K 2018": 1934.37,
+    "BIG Taswil 2023 (lapakgis)": 2198.03,
+    "Kemendagri 2023 (Alf-Anas)": 2198.03
+  }
+}

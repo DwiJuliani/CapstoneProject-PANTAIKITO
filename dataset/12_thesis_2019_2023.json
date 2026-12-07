@@ -1,0 +1,71 @@
+{
+ "label": "Analisis skripsi 2019-2023 (data tambahan)",
+ "note": "Proyek terpisah: sumber 5 GeoTIFF siap pakai, metode klasifikasi biner per piksel, cakupan dan rentang tahun berbeda. Jangan dibandingkan langsung dengan angka di atas.",
+ "abrasiHa": 88.75,
+ "akresiHa": 105.69,
+ "netHa": 16.94,
+ "perYearHa": 4.23,
+ "trend": [
+  {
+   "period": "2019-2020",
+   "abrasiHa": 90.72,
+   "akresiHa": 84.53,
+   "netHa": -6.19
+  },
+  {
+   "period": "2020-2021",
+   "abrasiHa": 93.05,
+   "akresiHa": 74.49,
+   "netHa": -18.56
+  },
+  {
+   "period": "2021-2022",
+   "abrasiHa": 59.34,
+   "akresiHa": 226.35,
+   "netHa": 167.01
+  },
+  {
+   "period": "2022-2023",
+   "abrasiHa": 192.91,
+   "akresiHa": 67.59,
+   "netHa": -125.32
+  }
+ ],
+ "segments": [
+  {
+   "label": "Muara Bangkahulu",
+   "abrasiHa": 9.5,
+   "akresiHa": 18.02,
+   "netHa": 8.52
+  },
+  {
+   "label": "Teluk Segara",
+   "abrasiHa": 61.23,
+   "akresiHa": 32.9,
+   "netHa": -28.33
+  },
+  {
+   "label": "Sungai Serut",
+   "abrasiHa": 18.02,
+   "akresiHa": 54.77,
+   "netHa": 36.75
+  }
+ ],
+ "modelScores": [
+  {
+   "model": "Linear Regression",
+   "maeAbrasi": 24.1,
+   "maeAkresi": 15.2
+  },
+  {
+   "model": "Random Forest",
+   "maeAbrasi": 21.2,
+   "maeAkresi": 29.2
+  },
+  {
+   "model": "Gradient Boosting",
+   "maeAbrasi": 21.5,
+   "maeAkresi": 35.0
+  }
+ ]
+}

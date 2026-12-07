@@ -1,0 +1,18 @@
+{
+  "name": "Kota Bengkulu",
+  "source": "BIG ADMINISTRASIKABUPATEN_AR_50K, NAMOBJ='Kota Bengkulu'",
+  "bbox_wgs84": [
+    102.24715,
+    -3.9817,
+    102.35991,
+    -3.74321
+  ],
+  "bbox_order": [
+    "west",
+    "south",
+    "east",
+    "north"
+  ],
+  "area_km2": 1934.37,
+  "reference_coastline_km": 139.38
+}

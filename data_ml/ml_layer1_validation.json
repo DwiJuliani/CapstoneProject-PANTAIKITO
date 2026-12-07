@@ -1,0 +1,221 @@
+{
+  "layer1": {
+    "purpose": "Validasi silang terhadap penilaian kerentanan independen yang dipublikasikan (Zamdial et al. 2018, Jurnal Enggano 3(1): 65-80). Fitur berasal HANYA dari data satelit dan gelombang; indeks rujukan tidak digunakan sebagai masukan.",
+    "ground_truth": "Indeks Kerentanan Pantai (IKP), Zamdial et al. 2018",
+    "n_locations": 14,
+    "coordinate_note": "Paper tidak memuat koordinat; posisi dipetakan dari nama tempat dan bersifat aproksimasi. Nilai laju disampel dengan rata-rata berbobot 25 transect terdekat, sehingga toleran terhadap kesalahan beberapa ratus meter.",
+    "locations": [
+      {
+        "name": "Pondok Besi",
+        "lat": -3.788,
+        "lon": 102.261,
+        "ikp": 8.9,
+        "lrr": -1.4322,
+        "nsm": -8.5654,
+        "epr": -1.7131,
+        "r2": 0.4353,
+        "se": 1.4326,
+        "wave": 1.574,
+        "erosion_signal": 0.6235
+      },
+      {
+        "name": "Jembatan S. Bangkahulu",
+        "lat": -3.793,
+        "lon": 102.26,
+        "ikp": 12.6,
+        "lrr": -1.4283,
+        "nsm": -8.5432,
+        "epr": -1.7087,
+        "r2": 0.4347,
+        "se": 1.4315,
+        "wave": 1.574,
+        "erosion_signal": 0.6208
+      },
+      {
+        "name": "Pasar Bengkulu",
+        "lat": -3.797,
+        "lon": 102.259,
+        "ikp": 12.6,
+        "lrr": -1.4241,
+        "nsm": -8.5186,
+        "epr": -1.7037,
+        "r2": 0.4339,
+        "se": 1.43,
+        "wave": 1.574,
+        "erosion_signal": 0.618
+      },
+      {
+        "name": "Teluk Sepang",
+        "lat": -3.806,
+        "lon": 102.262,
+        "ikp": 13.4,
+        "lrr": -1.4048,
+        "nsm": -8.3986,
+        "epr": -1.6797,
+        "r2": 0.4303,
+        "se": 1.4206,
+        "wave": 1.574,
+        "erosion_signal": 0.6045
+      },
+      {
+        "name": "Sungai Hitam",
+        "lat": -3.825,
+        "lon": 102.269,
+        "ikp": 17.9,
+        "lrr": -2.6657,
+        "nsm": -14.3776,
+        "epr": -2.8753,
+        "r2": 0.5863,
+        "se": 1.5896,
+        "wave": 1.574,
+        "erosion_signal": 1.5629
+      },
+      {
+        "name": "Muara S. Bangkahulu",
+        "lat": -3.816,
+        "lon": 102.265,
+        "ikp": 17.9,
+        "lrr": -1.6108,
+        "nsm": -9.7076,
+        "epr": -1.9416,
+        "r2": 0.4417,
+        "se": 1.5952,
+        "wave": 1.574,
+        "erosion_signal": 0.7115
+      },
+      {
+        "name": "Pantai Jakat",
+        "lat": -3.799,
+        "lon": 102.259,
+        "ikp": 17.9,
+        "lrr": -1.4215,
+        "nsm": -8.5032,
+        "epr": -1.7007,
+        "r2": 0.4335,
+        "se": 1.429,
+        "wave": 1.574,
+        "erosion_signal": 0.6162
+      },
+      {
+        "name": "Malabero",
+        "lat": -3.785,
+        "lon": 102.256,
+        "ikp": 17.9,
+        "lrr": -1.4331,
+        "nsm": -8.5708,
+        "epr": -1.7142,
+        "r2": 0.4356,
+        "se": 1.4327,
+        "wave": 1.574,
+        "erosion_signal": 0.6242
+      },
+      {
+        "name": "Sumur Meleleh",
+        "lat": -3.79,
+        "lon": 102.257,
+        "ikp": 17.9,
+        "lrr": -1.4303,
+        "nsm": -8.5548,
+        "epr": -1.711,
+        "r2": 0.4351,
+        "se": 1.4319,
+        "wave": 1.574,
+        "erosion_signal": 0.6223
+      },
+      {
+        "name": "Samudera Ujung",
+        "lat": -3.8,
+        "lon": 102.258,
+        "ikp": 19.0,
+        "lrr": -1.4204,
+        "nsm": -8.4966,
+        "epr": -1.6993,
+        "r2": 0.4333,
+        "se": 1.4285,
+        "wave": 1.574,
+        "erosion_signal": 0.6155
+      },
+      {
+        "name": "Pantai Panjang",
+        "lat": -3.824,
+        "lon": 102.272,
+        "ikp": 19.6,
+        "lrr": -2.5089,
+        "nsm": -13.5588,
+        "epr": -2.7116,
+        "r2": 0.5854,
+        "se": 1.4981,
+        "wave": 1.574,
+        "erosion_signal": 1.4686
+      },
+      {
+        "name": "Sumber Jaya",
+        "lat": -3.85,
+        "lon": 102.276,
+        "ikp": 26.8,
+        "lrr": -5.9516,
+        "nsm": -32.4726,
+        "epr": -6.4948,
+        "r2": 0.4248,
+        "se": 4.9675,
+        "wave": 1.574,
+        "erosion_signal": 2.5284
+      },
+      {
+        "name": "Muara Lempuing",
+        "lat": -3.842,
+        "lon": 102.274,
+        "ikp": 28.3,
+        "lrr": -1.9079,
+        "nsm": -12.5977,
+        "epr": -2.5196,
+        "r2": 0.2632,
+        "se": 2.7107,
+        "wave": 1.574,
+        "erosion_signal": 0.5022
+      },
+      {
+        "name": "Pasir Putih",
+        "lat": -3.86,
+        "lon": 102.278,
+        "ikp": 34.6,
+        "lrr": -2.8528,
+        "nsm": -14.308,
+        "epr": -2.8616,
+        "r2": 0.7788,
+        "se": 1.1902,
+        "wave": 1.574,
+        "erosion_signal": 2.2217
+      }
+    ],
+    "validation": {
+      "laju saja (LRR)": {
+        "mae": 5.98,
+        "r": 0.27,
+        "accuracy": 0.429
+      },
+      "laju + gelombang": {
+        "mae": 5.98,
+        "r": 0.27,
+        "accuracy": 0.429
+      },
+      "laju + NSM + gelombang": {
+        "mae": 6.93,
+        "r": 0.216,
+        "accuracy": 0.357
+      },
+      "semua fitur": {
+        "mae": 6.06,
+        "r": 0.032,
+        "accuracy": 0.357
+      },
+      "sinyal erosi + gelombang": {
+        "mae": 5.66,
+        "r": 0.413,
+        "accuracy": 0.5
+      }
+    },
+    "best_model": "sinyal erosi + gelombang",
+    "baseline_accuracy": 0.5
+  }
+}

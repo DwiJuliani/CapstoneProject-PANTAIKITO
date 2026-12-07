@@ -1,0 +1,11 @@
+{
+  "osm_id": 16196019,
+  "polygon_km2": 0.14,
+  "land_part_km2": 0.14,
+  "sea_part_km2": 0.0,
+  "official_land_km2": 144.52,
+  "bbox_width_m": 515,
+  "bbox_height_m": 487,
+  "shoreline_in_bbox_km": 0.0,
+  "verdict": "NOT CONFIRMED: the land part does not match either."
+}
