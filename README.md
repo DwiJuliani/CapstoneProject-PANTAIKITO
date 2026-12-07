@@ -29,7 +29,7 @@ Open-Meteo, serta lapisan tanah WRB dan terrain SRTM yang dirender di peta Leafl
 Menjalankan dashboard yang sudah jadi di komputer sendiri — tidak perlu mengolah data:
 
 ```bash
-git clone https://github.com/auli4hafidzah-hue/pantaikito.git
+git clone https://github.com/DwiJuliani/CapstoneProject-PANTAIKITO.git
 cd pantaikito/site
 python3 -m http.server 8080
 # buka http://localhost:8080/

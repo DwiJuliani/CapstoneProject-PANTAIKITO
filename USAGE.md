@@ -12,7 +12,7 @@ Two independent ways to use this repository:
 Requirements: Python 3.8+ (only for the built-in HTTP server), a modern browser.
 
 ```bash
-git clone https://github.com/auli4hafidzah-hue/pantaikito.git
+git clone https://github.com/DwiJuliani/CapstoneProject-PANTAIKITO.git
 cd pantaikito/site
 python3 -m http.server 8080
 ```

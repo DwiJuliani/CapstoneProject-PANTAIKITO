@@ -22,7 +22,7 @@ Versi teknis lengkap (Inggris) ada di `USAGE.md`.
 Butuh Python 3 saja (untuk server statis bawaan).
 
 ```bash
-git clone https://github.com/auli4hafidzah-hue/pantaikito.git
+git clone https://github.com/DwiJuliani/CapstoneProject-PANTAIKITO.git
 cd pantaikito/site
 python3 -m http.server 8080
 ```
