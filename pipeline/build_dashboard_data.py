@@ -16,7 +16,7 @@ B = Path("/home/ubuntu/bengkulu_shoreline")
 OUT = B / "dashboard_final"
 OUT.mkdir(exist_ok=True)
 
-PERIODS = [(2021, 2023), (2023, 2024), (2024, 2026)]
+PERIODS = [(2021, 2023), (2023, 2024), (2024, 2025), (2025, 2026)]
 TOTAL = (2021, 2026)
 
 
@@ -54,7 +54,7 @@ years = sorted(pts)
 
 coord = {}
 for r in rates:
-    for y in (2026, 2024, 2023, 2021):
+    for y in (2026, 2025, 2024, 2023, 2021):
         if r["id"] in pts[y]:
             lon, lat, _ = pts[y][r["id"]]
             coord[r["id"]] = (round(lat, 5), round(lon, 5), y)

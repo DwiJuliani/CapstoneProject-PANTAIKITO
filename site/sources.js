@@ -75,6 +75,26 @@ window.SHORE_SOURCES = {
     "tif_mb": 18.0
    },
    {
+    "year": 2025,
+    "sensors": {
+     "S2": 344
+    },
+    "scenes": 0,
+    "example": "S2C_47MRS_20250718_0_L2A",
+    "example_date": "2025-07-18",
+    "used": [
+     "S2"
+    ],
+    "sensors_used": "S2 saja (COG AWS)",
+    "available_only": {
+     "L8": 0,
+     "L9": 0
+    },
+    "n_total": 344,
+    "tif_mb": 11.8,
+    "note": "119 scene dipakai setelah saringan tutupan awan 60% dan masking SCL; GEE tidak dipakai karena service account sudah tidak ada"
+   },
+   {
     "year": 2026,
     "sensors": {
      "L8": 45,
@@ -104,6 +124,7 @@ window.SHORE_SOURCES = {
    "2021",
    "2023",
    "2024",
+   "2025",
    "2026"
   ]
  },

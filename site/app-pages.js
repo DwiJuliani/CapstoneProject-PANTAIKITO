@@ -64,10 +64,10 @@
   function buildAnalisis() {
     var s = D.summary, rc = D.meta.areaRecheck, ar = D.area;
     var h = head("02 · Analisis window 2021–2026", "Garis pantai mundur, tetapi tidak merata.",
-      "Rata-rata laju hanya " + nf(s.mean, 3) + " m/tahun karena akresi ekstrem menetralkan sebagian besar erosi; median " + nf(s.median, 3) + " m/tahun dan " + nf(s.erodingPct, 1) + "% transect mengalami erosi. Angka-angka berikut dihitung dari " + nf(s.n, 0) + " transect dengan empat observasi lengkap.");
+      "Rata-rata laju hanya " + nf(s.mean, 3) + " m/tahun karena akresi ekstrem menetralkan sebagian besar erosi; median " + nf(s.median, 3) + " m/tahun dan " + nf(s.erodingPct, 1) + "% transect mengalami erosi. Angka-angka berikut dihitung dari " + nf(s.n, 0) + " transect dengan lima observasi lengkap.");
 
     h += sec("Ringkasan laju", tm(), ledger([
-      ["Transect", nf(s.n, 0), "4 observasi lengkap"],
+      ["Transect", nf(s.n, 0), "5 observasi lengkap"],
       ["Rata-rata LRR", nf(s.mean, 3) + "<small>m/th</small>", "ditarik oleh akresi ekstrem", s.mean < 0 ? "neg" : "pos"],
       ["Median LRR", nf(s.median, 3) + "<small>m/th</small>", "nilai tengah, tahan outlier", "neg"],
       ["Transect erosi", nf(s.erodingPct, 1) + "<small>%</small>", nf(s.eroding, 0) + " dari " + nf(s.n, 0)],
@@ -236,12 +236,12 @@
         ["MAE latih", nf(M1.mae_train_m, 2) + "<small>m</small>", "lebih besar dari baseline: bukan overfitting"]
       ]) + "<div style='height:18px'></div>" +
       table("Model satu langkah ke depan vs baseline persistensi", ["Uji", "n uji", "MAE model (m)", "MAE baseline (m)", "Selisih (m)"], [
-        { c: ["Window utama, 4 observasi", nf(M1.n_test, 0), nf(M1.mae_test_m, 2), nf(M1.baseline_persist_m, 2), "<span class='neg'>" + sg(M1.improvement_over_baseline_m, 2) + "</span>"] },
+        { c: ["Window utama, 5 observasi", nf(M1.n_test, 0), nf(M1.mae_test_m, 2), nf(M1.baseline_persist_m, 2), "<span class='neg'>" + sg(M1.improvement_over_baseline_m, 2) + "</span>"] },
         { c: ["Seri panjang, 9 observasi", nf(L.all.n_test, 0), nf(L.all.mae_m, 2), nf(L.all.baseline_m, 2), "<span class='neg'>" + sg(L.all.improvement_m, 2) + "</span>"] },
         { c: ["Era A 1996–2018 (L5/L7)", nf(L.era_a.n_test, 0), nf(L.era_a.mae_m, 2), nf(L.era_a.baseline_m, 2), "<span class='neg'>" + sg(L.era_a.improvement_m, 2) + "</span>"] },
         { c: ["Era B 2021–2026 (L8/L9+S2)", nf(L.era_b.n_test, 0), nf(L.era_b.mae_m, 2), nf(L.era_b.baseline_m, 2), "<span class='neg'>" + sg(L.era_b.improvement_m, 2) + "</span>"] }
       ]) +
-      "<p class='note bad'><b>Model kalah dari asumsi “posisi tahun depan sama dengan sekarang”</b> pada setiap uji, termasuk ketika observasi ditambah dari empat ke sembilan dan ketika dua keluarga sensor dipisah. Galat sebaran tahunan (simpangan 11–18 m) jauh melebihi tren yang diukur, jadi ini batas sensor, bukan batas algoritma.</p>");
+      "<p class='note bad'><b>Model kalah dari asumsi “posisi tahun depan sama dengan sekarang”</b> pada setiap uji, termasuk ketika observasi ditambah dari lima ke sembilan dan ketika dua keluarga sensor dipisah. Galat sebaran tahunan (simpangan 11–18 m) jauh melebihi tren yang diukur, jadi ini batas sensor, bukan batas algoritma.</p>");
 
     var p30 = D.ml.projTotals["2030"];
     h += sec("Proyeksi", "Ekstrapolasi linear dari LRR terukur, bukan keluaran model pembelajaran mesin. " + tm(),

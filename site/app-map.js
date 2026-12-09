@@ -23,16 +23,17 @@
     lrr: { label: "Laju LRR 2021–2026", unit: "m/tahun", d: 2, val: function (t) { return t.lrr; },
       bounds: [-5, -2, -0.5, 0, 0.5, 2, 5, Infinity],
       labels: ["mundur > 5", "mundur 2–5", "mundur 0,5–2", "mundur 0–0,5", "nol / maju 0–0,5", "maju 0,5–2", "maju 2–5", "maju > 5"],
-      hint: "Kemiringan regresi linear posisi garis pantai terhadap waktu (4 observasi). Negatif = erosi." },
+      hint: "Kemiringan regresi linear posisi garis pantai terhadap waktu (5 observasi). Negatif = erosi." },
     "2021-2026": { label: "Perubahan total 2021→2026", unit: "m", d: 1, val: function (t) { return t.ch["2021-2026"]; },
       bounds: [-50, -20, -5, -1, 0, 1, 5, Infinity],
       labels: ["mundur > 50", "mundur 20–50", "mundur 5–20", "mundur 1–5", "mundur 0–1", "nol / maju 0–1", "maju 1–5", "maju > 5"],
       hint: "Selisih posisi antara 2026 dan 2021 pada transect yang sama." },
     "2021-2023": { label: "Perubahan 2021→2023", unit: "m", d: 1, val: function (t) { return t.ch["2021-2023"]; }, bounds: null, labels: null, hint: "Selisih posisi antar-observasi berurutan. Skala tahunan dipengaruhi musim dan pasang surut." },
     "2023-2024": { label: "Perubahan 2023→2024", unit: "m", d: 1, val: function (t) { return t.ch["2023-2024"]; }, bounds: null, labels: null, hint: "Selisih posisi antar-observasi berurutan. Skala tahunan dipengaruhi musim dan pasang surut." },
-    "2024-2026": { label: "Perubahan 2024→2026", unit: "m", d: 1, val: function (t) { return t.ch["2024-2026"]; }, bounds: null, labels: null, hint: "Selisih posisi antar-observasi berurutan. Skala tahunan dipengaruhi musim dan pasang surut." }
+    "2024-2025": { label: "Perubahan 2024→2025", unit: "m", d: 1, val: function (t) { return t.ch["2024-2025"]; }, bounds: null, labels: null, hint: "Selisih posisi antar-observasi berurutan. Skala tahunan dipengaruhi musim dan pasang surut." },
+    "2025-2026": { label: "Perubahan 2025→2026", unit: "m", d: 1, val: function (t) { return t.ch["2025-2026"]; }, bounds: null, labels: null, hint: "Selisih posisi antar-observasi berurutan. Skala tahunan dipengaruhi musim dan pasang surut." }
   };
-  ["2021-2023", "2023-2024", "2024-2026"].forEach(function (k) { METRICS[k].bounds = METRICS["2021-2026"].bounds; METRICS[k].labels = METRICS["2021-2026"].labels; });
+  ["2021-2023", "2023-2024", "2024-2025", "2025-2026"].forEach(function (k) { METRICS[k].bounds = METRICS["2021-2026"].bounds; METRICS[k].labels = METRICS["2021-2026"].labels; });
   METRICS.lrr.labels = METRICS.lrr.labels.slice();
 
   function klass(m, v) { for (var i = 0; i < m.bounds.length; i++) if (v < m.bounds[i]) return i; return m.bounds.length - 1; }
@@ -61,7 +62,7 @@
   var selRing = null;
   var tip = L.tooltip({ className: "tt", direction: "top", offset: [0, -10], permanent: false });
 
-  var YEAR_COLOR = { 2021: "#ffffff", 2023: "#c4b5fd", 2024: "#f9a8d4", 2026: "#ffd23f" };
+  var YEAR_COLOR = { 2021: "#ffffff", 2023: "#c4b5fd", 2024: "#f9a8d4", 2025: "#7dd3fc", 2026: "#ffd23f" };
   function drawMapLegend() {
     var on = D.years.slice().sort().filter(function (y) { return S.years[y]; });
     var el = $("mapLegend");
@@ -242,7 +243,7 @@
     S.sel = t;
     var zc = t.zone ? ZONE_COLOR[t.zone] : "#5d6b7a";
     var yrs = Object.keys(t.ys).map(Number).sort();
-    var per = ["2021-2023", "2023-2024", "2024-2026"].map(function (k) { return t.ch[k] == null ? "–" : sg(t.ch[k], 1) + " m"; }).join(" · ");
+    var per = ["2021-2023", "2023-2024", "2024-2025", "2025-2026"].map(function (k) { return t.ch[k] == null ? "–" : sg(t.ch[k], 1) + " m"; }).join(" · ");
     $("dKick").textContent = "Transect #" + t.id;
     $("dTitle").textContent = t.kec;
     $("dBody").innerHTML =
@@ -255,7 +256,7 @@
       "<div><dt>Galat baku LRR</dt><dd>" + nf(t.se, 2) + "</dd></div><div><dt>Observasi</dt><dd>" + yrs.length + " tahun</dd></div></dl>" +
       "<div class='kicker'>Posisi relatif terhadap " + yrs[0] + "</div>" + sparkSvg(t) +
       "<p class='small-note'>Antar-observasi: " + per + "</p>" +
-      "<p class='small-note'>R² menyatakan kualitas kecocokan garis, bukan uji signifikansi: empat observasi tidak cukup untuk itu. Posisi belum dikoreksi pasang surut.</p>" +
+      "<p class='small-note'>R² menyatakan kualitas kecocokan garis, bukan uji signifikansi: lima observasi tidak cukup untuk itu. Posisi belum dikoreksi pasang surut.</p>" +
       terrainBlock(t);
     $("drawer").classList.add("is-open");
     renderSelRing(); drawStrip();
